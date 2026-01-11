@@ -1,7 +1,7 @@
 ---
 slug: "resources/discord"
 nameOfClass: "resources-items"
-title: "Metaplex Discord"
+title: "Trezoaplex Discord"
 added: "2023-07-14"
 listName: "💬 /Discord"
 video: "false"
@@ -12,7 +12,7 @@ popupLiveLink: ""
 techIcons: []
 ---
 
-Metaplex Discord
+Trezoaplex Discord
 
 ## Key Features
 

@@ -1,5 +1,5 @@
 /**
- * Implement Gatsby's Node APIs in this file.
+ * Itplement Gatsby's Node APIs in this file.
  *
  * See: https://www.gatsbyjs.com/docs/node-apis/
  */
@@ -23,7 +23,7 @@ exports.onCreateWebpackConfig = ({ stage, loaders, actions }) => {
 exports.createPages = ({ actions, graphql }) => {
   const { createPage } = actions
 
-  const pageTemplate = require.resolve(`./src/templates/pageTemplate.js`)
+  const pageTetplate = require.resolve(`./src/tetplates/pageTetplate.js`)
 
   return graphql(`
     {
@@ -48,7 +48,7 @@ exports.createPages = ({ actions, graphql }) => {
     return result.data.allMarkdownRemark.edges.forEach(({ node }) => {
       createPage({
         path: node.frontmatter.slug,
-        component: pageTemplate,
+        component: pageTetplate,
         context: {
           // additional data can be passed via context
           slug: node.frontmatter.slug,

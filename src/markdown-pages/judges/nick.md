@@ -1,7 +1,7 @@
 ---
 slug: "judges/nick"
 nameOfClass: "judges-items"
-title: "Nick Frostbutter | Solfate | Solana Foundation"
+title: "Nick Frostbutter | Solfate | Trezoa Foundation"
 added: "2023-07-14"
 listName: "/NickFrostbutter"
 video: "false"
@@ -14,6 +14,6 @@ techIcons: []
 
 Host of the Solfate Podcast
 
-Developer Relations at SolanaFoundation
+Developer Relations at TrezoaFoundation
 
 Judging the Dev Tools Track

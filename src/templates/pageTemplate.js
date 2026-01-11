@@ -4,7 +4,7 @@ import PopupTerminalWindow from "../components/PopupTerminalWindow"
 import Seo from "../components/seo"
 import Layout from "../components/layout"
 
-export default function Template({
+export default function Tetplate({
   data, // this prop will be injected by the GraphQL query below.
 }) {
   const { markdownRemark } = data // data.markdownRemark holds our post data

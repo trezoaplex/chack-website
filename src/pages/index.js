@@ -10,7 +10,7 @@ import FloatingButton from "../components/FloatingButton"
 
 const IndexPage = () => (
   <>
-    <Seo title="Metaplex cHack" />
+    <Seo title="Trezoaplex cHack" />
     <Layout>
       <Header />
       <div className="container">

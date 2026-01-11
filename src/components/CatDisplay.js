@@ -21,28 +21,28 @@ const CatDisplay = ({ text }) => {
         <div className="break"></div>
       </h2>
       <p>
-        {"A compression-focused hackathon for developers building the future of Solana NFTs and NFT tooling with 1 million $MPLX up for grabs."}
+        {"A compression-focused hackathon for developers building the future of Trezoa NFTs and NFT tooling with 1 million $TPLX up for grabs."}
       </p>
       <div>
         <b style={{ fontSize: "24px" }}>{"Grand Prizes "}</b>
       </div>
       <div>
         <b>{"First Place – "}</b>
-        {"250,000 $MPLX"}
+        {"250,000 $TPLX"}
       </div>
       <div>
         <b>{"Second Place – "}</b>
-        {"100,000 $MPLX"}
+        {"100,000 $TPLX"}
       </div>
       <div>
         <b>{"Third Place – "}</b>
-        {"50,000 $MPLX"}
+        {"50,000 $TPLX"}
       </div>
       <div style={{ paddingTop: "20px" }}>
         <b style={{ fontSize: "24px" }}>{"Individual Tracks "}</b>
       </div>
       <div>
-        100,000 $MPLX per track
+        100,000 $TPLX per track
       </div>
     </div>
   )

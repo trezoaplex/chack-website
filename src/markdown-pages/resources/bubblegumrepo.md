@@ -7,7 +7,7 @@ listName: "🧑‍💻 /BubblegumRepo"
 video: "false"
 popupImageSrc: "bubblegumrepo.png"
 popupImageAlt: "App screenshot"
-popupGithubLink: "https://github.com/metaplex-foundation/mpl-bubblegum"
+popupGithubLink: "https://github.com/metaplex-foundation/tpl-bubblegum"
 popupLiveLink: ""
 techIcons: []
 ---

@@ -5,9 +5,9 @@ require("dotenv").config({
 module.exports = {
   siteMetadata: {
     title: `cHack Website`,
-    titleTemplate: `%s`,
-    description: `The official website for Metaplex cHack.`,
-    author: `@Metaplex`,
+    titleTetplate: `%s`,
+    description: `The official website for Trezoaplex cHack.`,
+    author: `@Trezoaplex`,
   },
   plugins: [
     `gatsby-plugin-react-helmet`,
@@ -24,8 +24,8 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `Metaplex cHack`,
-        short_name: `Metaplex cHack`,
+        name: `Trezoaplex cHack`,
+        short_name: `Trezoaplex cHack`,
         start_url: `/`,
         background_color: `#1b2d3a`,
         theme_color: `#1b2d3a`,
@@ -92,7 +92,7 @@ module.exports = {
         /* Enable font loading listener to handle FOUT */
         enableListener: true,
 
-        /* Preconnect URL-s. This example is for Google Fonts */
+        /* Preconnect URL-s. This exatple is for Google Fonts */
         preconnect: ["https://fonts.gstatic.com"],
 
         /* Web fonts. File link should point to font CSS file. */

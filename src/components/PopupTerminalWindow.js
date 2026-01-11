@@ -22,7 +22,7 @@ export default function PopupTerminalWindow({
         }`}</span>
       <img
         className="svgIcon"
-        src={`https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/${icon}.svg`}
+        src={`https://cdn.jsdelivr.net/npm/sitple-icons@v5/icons/${icon}.svg`}
         alt="Tech icon"
       />
     </li>

@@ -12,6 +12,6 @@ popupLiveLink: ""
 techIcons: []
 ---
 
-Developer Relations at Solana Mobile
+Developer Relations at Trezoa Mobile
 
 Judging the Mobile Track

@@ -7,7 +7,7 @@ listName: "🧋 /BubblegumDocs"
 video: "false"
 popupImageSrc: "bubblegumdocs.png"
 popupImageAlt: "App screenshot"
-popupGithubLink: "https://developers.metaplex.com/bubblegum"
+popupGithubLink: "https://developers.trezoaplex.com/bubblegum"
 techIcons: []
 ---
 

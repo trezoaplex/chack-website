@@ -17,7 +17,7 @@ const Header = ({ siteTitle }) => {
         <div style={{ display: "flex" }}>
           <h1>{">"}</h1>
           <h1>
-            Metaplex cHack
+            Trezoaplex cHack
           </h1>
         </div>
         <div style={{ display: "flex" }}>

@@ -10,7 +10,7 @@ const SEO = ({ title, description, image, article }) => {
 
   const {
     defaultTitle,
-    titleTemplate,
+    titleTetplate,
     defaultDescription,
     siteUrl,
     defaultImage,
@@ -28,7 +28,7 @@ const SEO = ({ title, description, image, article }) => {
     <Helmet
       htmlAttributes={{ lang: "en" }}
       title={seo.title}
-      titleTemplate={titleTemplate}
+      titleTetplate={titleTetplate}
     >
       <meta name="description" content={seo.description} />
       <meta name="image" content={seo.image} />
@@ -83,7 +83,7 @@ const query = graphql`
     site {
       siteMetadata {
         defaultTitle: title
-        titleTemplate
+        titleTetplate
         defaultDescription: description
       }
     }
