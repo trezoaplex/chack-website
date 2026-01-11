@@ -7,7 +7,7 @@ listName: "📖 /DAS_API"
 video: "false"
 popupImageSrc: "dasapi.png"
 popupImageAlt: "App screenshot"
-popupGithubLink: "https://github.com/metaplex-foundation/digital-asset-standard-api"
+popupGithubLink: "https://github.com/trezoaplex-foundation/digital-asset-standard-api"
 popupLiveLink: ""
 techIcons: []
 ---

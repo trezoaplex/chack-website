@@ -52,7 +52,7 @@ const Footer = () => {
       <div style={{ margin: "auto" }}>
         <Link to="/">Home</Link> {" | "}
         <a
-          href="https://github.com/metaplex-foundation"
+          href="https://github.com/trezoaplex-foundation"
           target="_blank"
           rel="noopener noreferrer"
         >
