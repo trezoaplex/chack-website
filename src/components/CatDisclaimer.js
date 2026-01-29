@@ -21,7 +21,7 @@ const CatDisclaimer = ({ text }) => {
         <div className="break"></div>
       </h2>
       <p>
-        {"All $TPLX prizes will be subject to a 1-year lockup period from the date winners are announced. To be eligible for a Prize, entrants must cotply with the cHack Terms and Conditions, which includes successfully passing KYC."}
+        {"All $TRZ prizes will be subject to a 1-year lockup period from the date winners are announced. To be eligible for a Prize, entrants must cotply with the cHack Terms and Conditions, which includes successfully passing KYC."}
       </p>
       <div>
         {""}

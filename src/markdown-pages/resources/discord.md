@@ -7,7 +7,7 @@ listName: "💬 /Discord"
 video: "false"
 popupImageSrc: "discord.jpeg"
 popupImageAlt: "App screenshot"
-popupGithubLink: "https://discord.gg/metaplex"
+popupGithubLink: "https://discord.gg/trezoaplex"
 popupLiveLink: ""
 techIcons: []
 ---
